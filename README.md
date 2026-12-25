@@ -4,6 +4,8 @@ A walk-through 3D garden that works as a personalised digital gift. It opens in 
 
 **Live demo:** https://iinoufshahii.github.io/garden-gift-3d/
 
+[![The garden in the morning: a stone path winding through flowers towards a river and mountains](docs/garden.webp)](https://iinoufshahii.github.io/garden-gift-3d/)
+
 This is a portfolio sample. Every name, note and message in it is made up.
 
 ## What happens in it

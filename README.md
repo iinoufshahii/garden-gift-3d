@@ -17,9 +17,15 @@ This is a portfolio sample. Every name, note and message in it is made up.
 
 The names, chapters, rose notes, letter and hidden voucher, plus the objects along the path, the season, the colours and the time of day.
 
+## When 3D isn't available
+
+Some browsers have 3D graphics turned off. They get a picture version instead: the same walk, notes, surprises and letter over stills of the garden. On slower computers the 3D garden lowers its own detail to keep moving smoothly.
+
+Add `?view=pictures` to the address to see the picture version, or `?view=3d` to insist on 3D.
+
 ## Run it on your computer
 
-Everything is in `index.html`. Start a small local server in this folder and open the address it prints:
+The page is `index.html`, and `pictures/` holds the stills for the picture version. Start a small local server in this folder and open the address it prints:
 
 ```
 npx serve
@@ -29,7 +35,7 @@ An internet connection is needed, because Three.js and the fonts load from the w
 
 ## Built with
 
-HTML, CSS, JavaScript and [Three.js](https://threejs.org). The scene is made in code, with no photos or downloaded 3D models.
+HTML, CSS, JavaScript and [Three.js](https://threejs.org). The scene is made in code, with no photos or downloaded 3D models. The stills are captures of that scene.
 
 ## Status
 
